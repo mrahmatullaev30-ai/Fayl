@@ -1,0 +1,3 @@
+Python � turli sohalar uchun yuqori darajadagi umumiy maqsadli dasturlash tili.
+Uning dizayn falsafasi muhim chekinishdan foydalangan holda kodning o'qilishiga urg'u beradi.
+Shuningdek Python deyarli barcha platformalarda ishlay oladi, xususan Windows, Linux, Mac OS.
